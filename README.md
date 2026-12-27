@@ -1,6 +1,12 @@
 # Dual-of-FFNN-via-Lagrangian-NN
 
-Various Models ->
+Dual form of Feedforward NN for classification
+June 2026
+DOI: 10.13140/RG.2.2.27453.63204
+LicenseCC BY 4.0
+Akshay PatilAkshay Patil
+
+Various Models Implemented ->
 
 DeepSVMNetwork -> Lagrangian Multipliers in the weights (in summation) of the layers same as the Lagrangian Multipliers in the Activation Function
 
