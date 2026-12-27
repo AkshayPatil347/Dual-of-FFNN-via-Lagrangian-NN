@@ -4,7 +4,7 @@ Dual form of Feedforward NN for classification
 June 2026
 DOI: 10.13140/RG.2.2.27453.63204
 LicenseCC BY 4.0
-Akshay PatilAkshay Patil
+Akshay Patil
 
 Various Models Implemented ->
 
